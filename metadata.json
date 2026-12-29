@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday, Anushka",
+  "description": "A personal birthday surprise for Anushka from Devid, filled with a letter, memories, nicknames, and birthday candles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
